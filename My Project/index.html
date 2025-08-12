@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Memory Match Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="title">Smart Memory Match Game</h1>
+
+
+<div class="control-bar">
+   <button id="restart-btn">🔄Restart Game</button>
+  <button id="mute-sfx-btn">🔊 Sound On</button>
+  <button id="music-toggle">🎵 Toggle Music</button>
+  <button id="exit-btn">🚪 Exit</button>
+</div>
+
+
+  <div id="controls">
+  <p>Moves: <span id="move-count">0</span></p>
+  </div>
+
+
+  <div id="game-board" class="memory-game"></div>
+
+
+  <div id="congrats-message">🎉 Congratulations! You've matched all pairs! 🎉</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
